@@ -1,0 +1,7 @@
+Scripts/
+Lib/
+Include/
+pyvenv.cfg
+_pycache_/
+venv/
+
